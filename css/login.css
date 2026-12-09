@@ -1,0 +1,17 @@
+body{
+    background-color: aquamarine;
+    text-align: center;
+    color: darkorange;
+}
+.login{
+    background-color: black;
+    color: white;
+    text-align: center;
+    
+    margin-top: 370px;
+}
+button{
+    padding: 10px 5px;
+    background-color: white;
+    color: green;
+}

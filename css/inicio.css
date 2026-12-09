@@ -7,6 +7,7 @@ ul{
     margin: 0;
     padding: 0;
     overflow: hidden;
+    background-color:lightgreen;
 }
 ul li{
     float: left;
@@ -24,3 +25,15 @@ ul li a:hover{
     background-color: #111111;
 }
 
+.bad{
+    background-color: green;
+    border: solid;
+    border-radius: 20px;
+}
+
+.luar{
+    background-color: #111111;
+    border: solid;
+    border-radius: 20px;
+    border-color: white;
+}
